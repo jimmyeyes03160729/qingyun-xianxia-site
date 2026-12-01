@@ -1,0 +1,28 @@
+{
+  "latest_version": "1.1.0",
+  "latest_build": 10,
+  "updated_at": "2026-12-02",
+  "store_url": "https://apps.apple.com/developer/id0",
+  "changelog_zh": [
+    "新增完整英文版（The Legend of a Slacking Cultivator），支援首頁 System Setting → Language 即時切換三語",
+    "百蠻荒原、血煞魔殿、太虛星海全面升級為多街區鳥瞰分區，角色站位更清爽不重疊",
+    "新增 Apple iCloud 自動加密同步（同 Apple ID 之 iPhone / iPhone Duo / iPad 自動同步存檔）",
+    "新增「版本與更新預告」功能，隨時查看最新改版與下一版開發計畫",
+    "多項介面與戰鬥優化：頂部道具點擊說明、任務提示全據點同步、道侶不打自己、固定 NPC 不求饒"
+  ],
+  "changelog_en": [
+    "Full English localization (The Legend of a Slacking Cultivator) — switch anytime in System Setting > Language",
+    "Expanded Wilds of Baiman, Bloodfiend Hall, and Taixu Astral Sea into multi-district hubs with 9 new hand-painted scenes",
+    "Added automatic encrypted Apple iCloud Sync across iPhone, iPhone Duo, and iPad",
+    "Added in-game Version & Upcoming Update Notes viewer",
+    "UI & combat polish: tap-to-inspect HUD relics, synced quest markers, Dao Companion duel fix, and fixed NPCs no longer beg"
+  ],
+  "upcoming_zh": [
+    "【v1.2.0 開發預告】全新《化神飛升篇》擴充劇情與新流派功法籌備中",
+    "【體驗優化】更多隨機秘境奇遇與高階法寶連攜效果"
+  ],
+  "upcoming_en": [
+    "[v1.2.0 Preview] New 'Immortal Ascension' expansion chapter & new cultivation sect in development",
+    "[Polish] More secret realm encounters and high-tier artifact synergies"
+  ]
+}
