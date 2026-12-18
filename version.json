@@ -1,17 +1,12 @@
 {
-  "latest_version": "1.1.2",
-  "latest_build": 14,
-  "updated_at": "2026-12-13",
+  "latest_version": "1.3.0",
+  "updated_at": "2026-12-18",
   "store_url": "https://apps.apple.com/tw/app/id6840581546",
   "changelog_zh": [
-    "新增繁體中文與簡體中文的「預設／大」字體設定，英文維持原本大小。",
-    "大字模式改善對話、教學、卡牌說明與圖鑑的可讀性，戰鬥操作不變。",
-    "修正厲老魔、葛半仙與部分試煉角色頭像的白邊和殘留底色。"
+    "新增八種遊戲語言：日文、韓文、西班牙文、葡萄牙文、德文、法文、俄文及印尼文。"
   ],
   "changelog_en": [
-    "Added Default and Large text options for Traditional and Simplified Chinese. English text size is unchanged.",
-    "Large text improves readability in dialogue, tutorials, card descriptions, and the codex without changing combat controls.",
-    "Cleaned up white fringes and leftover backgrounds on several character portraits."
+    "Added eight in-game languages: Japanese, Korean, Spanish, Portuguese, German, French, Russian, and Indonesian."
   ],
   "upcoming_zh": [
     "【2.0 開發預告】《化神飛升篇》與新流派功法開發中，尚未推出。"
